@@ -9,3 +9,7 @@
 ## Sonstige:
 * [Notfunk DL4FLY](http://dl4fly.darc.de/index.html#features3-1 "Übersicht Notfunk von Tim DL4FLY")
 * [Link-Tool von Ubiquiti: von Wo nach Wo mit Was geht das?](https://link.ui.com/# "Ubnt Link-Tool")
+
+
+## Datenblätter:
+* [INA219 - U/I Monitor I²C](www.ti.com/lit/gpn/INA219)
