@@ -1,19 +1,19 @@
 ## Softwarestack:
 * asterisk + FreePbx (Telefonanlage)
-* NextCloud (Dateiablage + ... ?)
+* NextCloud oder Seafile (Dateiablage + ... ?)
 * Wordpress oder Wiki als Informationssystem
 * DHCP-Server an eth1 -> Switch (für Laptops und Telefone)
 * NTP-Server (zusammen mit RTC für Zeitsync)
-* 
+* HTML-Seite mit Telemetriedaten (siehe unter Hardware)
 
 
 ## Hardware
-* RTC (Zeitbasis)
+* RTC (Zeitbasis) Raspberry hat keine eigene RTC, Internetuhr stehen ggf. nicht zur Verfügung, Uhrzeit ist aber für viele wichtig
 * BM280 (Temperatur, Luftdruck, Luftfeuchtgkeit)
 * Lichtsensor ()
 * INA219 (Akkuzustand Basisanlage)
 * 1-wire für DS18S20
+* Raspberry Nano mit Kamera-Modul? (testen)
 
 ## Handling
-* alle Systeme sind (de-) aktivierbar, per default deaktiviert außer SSH
-* 
+* alle Systeme sind (de-) aktivierbar, per default alles deaktiviert außer SSH
