@@ -3,6 +3,9 @@
 * [AREDN Download Hardware <-> SoftwareMatrix](http://downloads.arednmesh.org/firmware/ubnt/html/stable.html "Hardware <-> SoftwareMatrix")
 * [AREDN komplette Dokumentation (en)](https://arednmesh.readthedocs.io/en/latest/ "AREDN Dokumentation")
 
+## Asterisk:
+* [Asterisk-Buch (de)](http://das-asterisk-buch.de "Buch über Asterisk in DE")
+
 ## Sonstige:
 * [Notfunk DL4FLY](http://dl4fly.darc.de/index.html#features3-1 "Übersicht Notfunk von Tim DL4FLY")
 * [Link-Tool von Ubiquiti: von Wo nach Wo mit Was geht das?](https://link.ui.com/# "Ubnt Link-Tool")
