@@ -18,3 +18,4 @@
 
 ## Datenblätter:
 * [INA219 - U/I Monitor I²C](www.ti.com/lit/gpn/INA219)
+* [BH1750 Lux-Messer](https://www.mouser.com/ds/2/348/bh1750fvi-e-186247.pdf)
