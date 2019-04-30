@@ -14,6 +14,7 @@
 * INA219 (Akkuzustand Basisanlage)
 * 1-wire für DS18S20
 * Raspberry Nano mit Kamera-Modul? (testen)
+* USB-GPS-Modul für Standort und Zeit
 
 ## Handling
 * alle Systeme sind (de-) aktivierbar, per default alles deaktiviert außer SSH
