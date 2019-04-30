@@ -21,7 +21,14 @@
 ### LCD:
 * [Netzmafia: LCD an I²C Bus](http://www.netzmafia.de/skripten/hardware/RasPi/Projekt-LCD/index.html "Netzmafia LCD-I²C")
 ### Kamera:
-* [Netzmafia: Kamera](http://www.netzmafia.de/skripten/hardware/RasPi/kamera/index.html "Netzmafia: RPi-Kamera") 
+* [Netzmafia: Kamera](http://www.netzmafia.de/skripten/hardware/RasPi/kamera/index.html "Netzmafia: RPi-Kamera")
+### BMP280
+* [Netzmafia BMP280 I²C (Bosch-Sensor Temperatur/Luftfeuchtigkeit/Luftdruck)](http://www.netzmafia.de/skripten/hardware/RasPi/Projekt-BMP280/index.html "Netzmafia BMP280")
+### PowerOff-Taster:
+* [Netzmafia PowerOff Taster](http://www.netzmafia.de/skripten/hardware/RasPi/Projekt-OnOff/index.html "Netzmafia PowerOff")
+### GPS (und Uhrzeit):
+* [Netzmafia USB-GPS-Empfänger](http://www.netzmafia.de/skripten/hardware/RasPi/Projekt-GPS/index.html)
+
 
 
 
