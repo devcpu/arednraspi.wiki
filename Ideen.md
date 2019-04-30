@@ -15,6 +15,10 @@
 * 1-wire für DS18S20
 * Raspberry Nano mit Kamera-Modul? (testen)
 * USB-GPS-Modul für Standort und Zeit
+* LCD-Display für aktuellen Status (CPU-Temp/Uhrzeit/UI-Monitor)
+* PowerOff Taster für Raspberry
+* USB-Schnellladebuchse
+* Licht
 
 ## Handling
 * alle Systeme sind (de-) aktivierbar, per default alles deaktiviert außer SSH
