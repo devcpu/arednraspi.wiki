@@ -20,6 +20,7 @@
 * [Netzmafia Raspberry allegemin:](http://www.netzmafia.de/skripten/hardware/RasPi/ "Netzmafia Raspberry Inhalt")
 ### LCD:
 * [Netzmafia: LCD an I²C Bus](http://www.netzmafia.de/skripten/hardware/RasPi/Projekt-LCD/index.html "Netzmafia LCD-I²C")
+* [LCD an I²C](https://tutorials-raspberrypi.de/hd44780-lcd-display-per-i2c-mit-dem-raspberry-pi-ansteuern/)
 ### Kamera:
 * [Netzmafia: Kamera](http://www.netzmafia.de/skripten/hardware/RasPi/kamera/index.html "Netzmafia: RPi-Kamera")
 ### BMP280
