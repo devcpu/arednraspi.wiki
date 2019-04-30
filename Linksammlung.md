@@ -15,6 +15,15 @@
 * [Notfunk DL4FLY](http://dl4fly.darc.de/index.html#features3-1 "Übersicht Notfunk von Tim DL4FLY")
 * [Link-Tool von Ubiquiti: von Wo nach Wo mit Was geht das?](https://link.ui.com/# "Ubnt Link-Tool")
 
+## Hardware:
+### Raspberrry:
+* [Netzmafia Raspberry allegemin:](http://www.netzmafia.de/skripten/hardware/RasPi/ "Netzmafia Raspberry Inhalt")
+### LCD:
+* [Netzmafia: LCD an I²C Bus](http://www.netzmafia.de/skripten/hardware/RasPi/Projekt-LCD/index.html "Netzmafia LCD-I²C")
+### Kamera:
+* [Netzmafia: Kamera](http://www.netzmafia.de/skripten/hardware/RasPi/kamera/index.html "Netzmafia: RPi-Kamera") 
+
+
 
 ## Datenblätter:
 * [INA219 - U/I Monitor I²C](www.ti.com/lit/gpn/INA219)
