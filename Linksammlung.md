@@ -23,6 +23,8 @@
 * [LCD an I²C](https://tutorials-raspberrypi.de/hd44780-lcd-display-per-i2c-mit-dem-raspberry-pi-ansteuern/)
 ### Kamera:
 * [Netzmafia: Kamera](http://www.netzmafia.de/skripten/hardware/RasPi/kamera/index.html "Netzmafia: RPi-Kamera")
+### INA219:
+* [python lib pi-ina219](https://pypi.org/project/pi-ina219/)
 ### BMP280
 * [Netzmafia BMP280 I²C (Bosch-Sensor Temperatur/Luftfeuchtigkeit/Luftdruck)](http://www.netzmafia.de/skripten/hardware/RasPi/Projekt-BMP280/index.html "Netzmafia BMP280")
 ### PowerOff-Taster:
