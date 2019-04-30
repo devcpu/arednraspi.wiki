@@ -12,13 +12,15 @@
 * BM280 (Temperatur, Luftdruck, Luftfeuchtgkeit)
 * Lichtsensor ()
 * INA219 (Akkuzustand Basisanlage)
-* 1-wire für DS18S20
+* 1-wire für DS18S20 (Innentemperatur?)
+* Bewegugsmelder (Spaßprojekt könnte als Alarm benutzt werden)
 * Raspberry Nano mit Kamera-Modul? (testen)
 * USB-GPS-Modul für Standort und Zeit
 * LCD-Display für aktuellen Status (CPU-Temp/Uhrzeit/UI-Monitor)
 * PowerOff Taster für Raspberry
 * USB-Schnellladebuchse
 * Licht
+* Anschlussmöglichkeit für Solarpanels und Lademöglichkeit durch Auto, Netzteil o.ä.
 
 ## Handling
 * alle Systeme sind (de-) aktivierbar, per default alles deaktiviert außer SSH
